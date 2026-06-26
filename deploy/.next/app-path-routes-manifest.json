@@ -1,0 +1,16 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/api/ai/strategy/route": "/api/ai/strategy",
+  "/body-growth/page": "/body-growth",
+  "/coaches/page": "/coaches",
+  "/coach-workspace/page": "/coach-workspace",
+  "/customers/page": "/customers",
+  "/executive-dashboard/page": "/executive-dashboard",
+  "/lead-growth/page": "/lead-growth",
+  "/login/page": "/login",
+  "/member-care/page": "/member-care",
+  "/page": "/",
+  "/pt-growth/[id]/page": "/pt-growth/[id]",
+  "/pt-growth/page": "/pt-growth",
+  "/referral-growth/page": "/referral-growth"
+}

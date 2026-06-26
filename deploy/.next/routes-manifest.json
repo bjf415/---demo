@@ -1,0 +1,122 @@
+{
+  "version": 3,
+  "pages404": true,
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [
+    {
+      "page": "/pt-growth/[id]",
+      "regex": "^/pt\\-growth/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/pt\\-growth/(?<nxtPid>[^/]+?)(?:/)?$"
+    }
+  ],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/body-growth",
+      "regex": "^/body\\-growth(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/body\\-growth(?:/)?$"
+    },
+    {
+      "page": "/coach-workspace",
+      "regex": "^/coach\\-workspace(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/coach\\-workspace(?:/)?$"
+    },
+    {
+      "page": "/coaches",
+      "regex": "^/coaches(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/coaches(?:/)?$"
+    },
+    {
+      "page": "/customers",
+      "regex": "^/customers(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/customers(?:/)?$"
+    },
+    {
+      "page": "/executive-dashboard",
+      "regex": "^/executive\\-dashboard(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/executive\\-dashboard(?:/)?$"
+    },
+    {
+      "page": "/lead-growth",
+      "regex": "^/lead\\-growth(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/lead\\-growth(?:/)?$"
+    },
+    {
+      "page": "/login",
+      "regex": "^/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/login(?:/)?$"
+    },
+    {
+      "page": "/member-care",
+      "regex": "^/member\\-care(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/member\\-care(?:/)?$"
+    },
+    {
+      "page": "/pt-growth",
+      "regex": "^/pt\\-growth(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/pt\\-growth(?:/)?$"
+    },
+    {
+      "page": "/referral-growth",
+      "regex": "^/referral\\-growth(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/referral\\-growth(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSuffix": ".prefetch.rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments"
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}
